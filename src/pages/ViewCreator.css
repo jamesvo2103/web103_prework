@@ -1,0 +1,30 @@
+.ViewCreator {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+    max-width: 600px;
+    margin: auto;
+}
+
+.creator-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1.5rem;
+}
+
+.creator-name {
+    margin-bottom: 0.5rem;
+}
+
+.creator-description {
+    color: #666;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.button {
+  margin: 0.5rem;
+}

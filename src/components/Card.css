@@ -1,0 +1,62 @@
+.Card {
+  border: 1px solid #d3d3d3;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1rem;
+  max-width: 300px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.card-image {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+}
+
+.name {
+  margin-top: 0;
+  color: #333;
+}
+
+.description {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 1rem;
+}
+
+.button:hover {
+  background-color: #0056b3;
+}
+/* src/components/Card.css */
+
+.card-buttons {
+  display: flex;
+  gap: 10px; /* Adds space between buttons */
+  margin-top: 1rem;
+}
+
+.edit-button {
+  background-color: #ffc107; /* A yellow color for edit */
+}
+
+.edit-button:hover {
+  background-color: #e0a800;
+}
